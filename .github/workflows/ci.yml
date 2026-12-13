@@ -1,0 +1,20 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - name: Eval gate (offline scripted model)
+        run: python scripts/run_evals.py --min-pass 0.9
+      - name: Retrieval numbers
+        run: python scripts/retrieval_steps.py
+      - name: Real-model evals (only runs if the ANTHROPIC_API_KEY secret is set)
+        if: env.ANTHROPIC_API_KEY != ''
+        run: python scripts/run_evals.py --model "anthropic:${{ vars.EVAL_MODEL || 'claude-sonnet-5-5' }}" --min-pass 0.9
