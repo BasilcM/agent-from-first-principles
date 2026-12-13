@@ -1,0 +1,20 @@
+{"query": "How many days do I have to return a laptop?", "expected": "returns#return-window"}
+{"query": "My parcel arrived broken", "expected": "returns#damaged-on-arrival"}
+{"query": "When will I get my money back?", "expected": "returns#refund-timing"}
+{"query": "Can I return opened earbuds?", "expected": "returns#non-returnable-items"}
+{"query": "Is water damage covered?", "expected": "warranty#not-covered"}
+{"query": "How do I make a warranty claim?", "expected": "warranty#how-to-claim"}
+{"query": "Warranty period for monitors", "expected": "warranty#coverage"}
+{"query": "How fast is delivery to Mumbai?", "expected": "shipping#delivery-times"}
+{"query": "Is shipping free?", "expected": "shipping#shipping-charges"}
+{"query": "Where is my tracking number?", "expected": "shipping#tracking"}
+{"query": "Can I cancel my order?", "expected": "shipping#cancellations"}
+{"query": "Do you take UPI?", "expected": "payments#accepted-methods"}
+{"query": "No cost EMI options", "expected": "payments#emi"}
+{"query": "I need a GST invoice", "expected": "payments#invoices"}
+{"query": "When is support open?", "expected": "support#support-hours"}
+{"query": "Can you give me a discount?", "expected": "support#what-support-can-do"}
+{"query": "Talk to a human", "expected": "support#escalation"}
+{"query": "cash on delivery limit", "expected": "payments#accepted-methods"}
+{"query": "accidental damage protection", "expected": "warranty#not-covered"}
+{"query": "refund to UPI how long", "expected": "returns#refund-timing"}

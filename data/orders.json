@@ -1,0 +1,74 @@
+{
+  "VC-1001": {
+    "customer": "c-01",
+    "item": "AeroBuds Pro earbuds",
+    "sku": "AB-PRO",
+    "price_inr": 7999,
+    "status": "delivered",
+    "ordered": "2026-11-20",
+    "delivered": "2026-11-24"
+  },
+  "VC-1002": {
+    "customer": "c-01",
+    "item": "Volt 65W USB-C charger",
+    "sku": "VT-65",
+    "price_inr": 2499,
+    "status": "shipped",
+    "ordered": "2026-12-10",
+    "eta": "2026-12-16",
+    "carrier": "BlueDart",
+    "tracking": "BD7781230"
+  },
+  "VC-1003": {
+    "customer": "c-02",
+    "item": "Nova 14 laptop",
+    "sku": "NV-14",
+    "price_inr": 68990,
+    "status": "delivered",
+    "ordered": "2026-10-02",
+    "delivered": "2026-10-06"
+  },
+  "VC-1004": {
+    "customer": "c-02",
+    "item": "Pixel-ish 8 phone case",
+    "sku": "PC-8",
+    "price_inr": 899,
+    "status": "processing",
+    "ordered": "2026-12-13"
+  },
+  "VC-1005": {
+    "customer": "c-03",
+    "item": "Lumen 27 monitor",
+    "sku": "LM-27",
+    "price_inr": 21499,
+    "status": "delivered",
+    "ordered": "2026-12-01",
+    "delivered": "2026-12-05"
+  },
+  "VC-1006": {
+    "customer": "c-03",
+    "item": "Volt 10K power bank",
+    "sku": "VT-10K",
+    "price_inr": 1799,
+    "status": "cancelled",
+    "ordered": "2026-11-28"
+  },
+  "VC-1007": {
+    "customer": "c-01",
+    "item": "Volt 10K power bank",
+    "sku": "VT-10K",
+    "price_inr": 1799,
+    "status": "delivered",
+    "ordered": "2026-12-08",
+    "delivered": "2026-12-11"
+  },
+  "VC-1008": {
+    "customer": "c-02",
+    "item": "Lumen 27 monitor",
+    "sku": "LM-27",
+    "price_inr": 21499,
+    "status": "delivered",
+    "ordered": "2026-12-10",
+    "delivered": "2026-12-13"
+  }
+}

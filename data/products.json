@@ -1,0 +1,8 @@
+{
+  "AB-PRO": {"name": "AeroBuds Pro earbuds", "price_inr": 7999, "stock": 14, "warranty_months": 12},
+  "VT-65": {"name": "Volt 65W USB-C charger", "price_inr": 2499, "stock": 0, "restock": "2026-12-22", "warranty_months": 12},
+  "NV-14": {"name": "Nova 14 laptop", "price_inr": 68990, "stock": 3, "warranty_months": 24},
+  "PC-8": {"name": "Pixel-ish 8 phone case", "price_inr": 899, "stock": 120, "warranty_months": 6},
+  "LM-27": {"name": "Lumen 27 monitor", "price_inr": 21499, "stock": 6, "warranty_months": 36},
+  "VT-10K": {"name": "Volt 10K power bank", "price_inr": 1799, "stock": 41, "warranty_months": 12}
+}

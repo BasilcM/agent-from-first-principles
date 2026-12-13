@@ -1,0 +1,9 @@
+httpx==0.29.0
+pydantic==2.13.5
+pillow==13.0.0
+pypdf==6.17.0
+reportlab==5.0.1
+fastapi==0.168.0
+python-multipart==0.0.32
+uvicorn[standard]==0.54.0
+pytest==9.1.1

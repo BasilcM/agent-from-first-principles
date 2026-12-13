@@ -1,0 +1,202 @@
+{
+  "loop_safety": {
+    "no_budget_wandering_model_capped_at_50_for_demo": {
+      "stop": "budget_steps",
+      "model_calls": 50,
+      "tool_calls": 50,
+      "tokens_in": 585000
+    },
+    "wandering_model_default_budget": {
+      "stop": "budget_steps",
+      "model_calls": 8,
+      "tool_calls": 8,
+      "tokens_in": 26400
+    },
+    "repeating_model_default_budget": {
+      "stop": "loop_detected",
+      "model_calls": 3,
+      "tool_calls": 2,
+      "tokens_in": 4500
+    }
+  },
+  "tools": {
+    "bad_args": "Validation error, fix the arguments and try again: order_id: String should match pattern '^VC-\\d{4}$'",
+    "unknown_tool": "Unknown tool 'refund_everything'. Available: lookup_order, check_stock, search_k",
+    "unconfirmed_write": "Not allowed yet: this action needs the customer's explicit confirmation. Ask them to confirm first.",
+    "slow_tool": {
+      "message": "Tool 'slow' failed (timed out after 0.5s). Don't guess the result; tell the customer and offer a human agent.",
+      "returned_after_ms": 700
+    },
+    "other_customers_order": {
+      "error": "No order VC-1003 on this customer's account."
+    },
+    "idempotency": {
+      "first": "RT-96705D",
+      "second": "RT-96705D",
+      "second_note": "idempotent_replay"
+    },
+    "schema_example": {
+      "name": "lookup_order",
+      "description": "Look up one of the customer's own orders: status, dates, tracking and whether it can be returned.",
+      "parameters": {
+        "properties": {
+          "order_id": {
+            "description": "Order number like VC-1002",
+            "pattern": "^VC-\\d{4}$",
+            "type": "string"
+          }
+        },
+        "required": [
+          "order_id"
+        ],
+        "type": "object"
+      }
+    }
+  },
+  "memory": {
+    "no_compaction": {
+      "transcript_tokens_after_turn": [
+        177,
+        2529,
+        5319,
+        8130,
+        11108
+      ],
+      "per_turn": [
+        177,
+        307,
+        640,
+        875,
+        1167,
+        1464,
+        1729,
+        2220,
+        2398,
+        2529,
+        2862,
+        3097,
+        3389,
+        3686,
+        3951,
+        4442,
+        4620,
+        4751,
+        5084,
+        5319,
+        5611,
+        5908,
+        6173,
+        6664,
+        6842,
+        6973,
+        7306,
+        7541,
+        7833,
+        8130,
+        8395,
+        8886,
+        9064,
+        9195,
+        9528,
+        9763,
+        10055,
+        10352,
+        10617,
+        11108
+      ],
+      "total_input_tokens_40_turns": 569733
+    },
+    "compaction_at_3000_tokens": {
+      "transcript_tokens_after_turn": [
+        177,
+        2529,
+        2983,
+        782,
+        1255
+      ],
+      "per_turn": [
+        177,
+        307,
+        640,
+        875,
+        1167,
+        1464,
+        1729,
+        2220,
+        2398,
+        2529,
+        2862,
+        762,
+        1054,
+        1350,
+        1615,
+        2106,
+        2284,
+        2415,
+        2748,
+        2983,
+        733,
+        1029,
+        1294,
+        1783,
+        1961,
+        2092,
+        2425,
+        2660,
+        2952,
+        782,
+        1047,
+        1536,
+        1713,
+        1844,
+        2177,
+        2412,
+        2704,
+        3001,
+        766,
+        1255
+      ],
+      "total_input_tokens_40_turns": 203541
+    },
+    "long_term_next_session_system_prompt_tail": [
+      "What this customer asked us to remember:",
+      "- I prefer UPI refunds"
+    ]
+  },
+  "media": {
+    "large_photo": {
+      "original_px": [
+        4000,
+        3000
+      ],
+      "original_bytes": 54771,
+      "sent_px": [
+        1270,
+        952
+      ],
+      "sent_bytes": 31187,
+      "visual_tokens_as_sent": 1564,
+      "naive_resize_to_1568_edge_tokens": 2352,
+      "note": "Claude would shrink anything over its 1568-token budget itself"
+    },
+    "rejected": {
+      "not_really.png (a shell script)": "rejected: not_really.png (a shell script): only images (PNG, JPEG, WebP) and PDFs are supported",
+      "6 MB image": "rejected: 6 MB image is larger than 5 MB",
+      "21-page PDF": "rejected: 21-page PDF has 21 pages; the limit is 20"
+    },
+    "pdf_text_extracted": "VoltCart Tax Invoice\nInvoice no: INV-1007-26\nOrder: VC-1007\nDate: 2026-12-11\nBill to: Customer c-01\nItem: Volt 10K power bank\nQty: 1\nTotal (incl. GST): Rs 1,799"
+  },
+  "trace_events": [
+    "user",
+    "model",
+    "tool",
+    "model",
+    "tool",
+    "model",
+    "needs_confirmation",
+    "stop",
+    "confirmation",
+    "model",
+    "stop"
+  ]
+}

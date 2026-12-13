@@ -1,0 +1,25 @@
+{
+  "1. exact words, original policies": {
+    "hit@1": 0.7,
+    "hit@3": 0.9,
+    "mrr": 0.792,
+    "misses": [
+      "My parcel arrived broken",
+      "Can I cancel my order?"
+    ]
+  },
+  "2. light stemming, original policies": {
+    "hit@1": 0.8,
+    "hit@3": 0.95,
+    "mrr": 0.875,
+    "misses": [
+      "When is support open?"
+    ]
+  },
+  "3. light stemming, support hours section rewritten": {
+    "hit@1": 0.85,
+    "hit@3": 1.0,
+    "mrr": 0.925,
+    "misses": []
+  }
+}
